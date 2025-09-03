@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join DFR - Application Form | Dallas Formula Racing</title>
+    <meta name="description" content="Apply to join Dallas Formula Racing (DFR) - UT Dallas's student-led motorsport engineering team competing in Formula SAE.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../assets/images/DFRFavicon.png">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../styles/colors.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/application.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="../assets/images/DFRFavicon.png" alt="DFR Logo" class="logo-img">
+                <span class="logo-text">Dallas Formula Racing</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="team.html" class="nav-link">Team</a></li>
+                <li><a href="cars.html" class="nav-link">Cars</a></li>
+                <li><a href="history.html" class="nav-link">History</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="application.html" class="nav-link nav-cta">Apply Now</a></li>
+            </ul>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Application Header -->
+    <section class="application-header">
+        <div class="container">
+            <div class="header-content">
+                <h1>Join Dallas Formula Racing</h1>
+                <p>Become part of UT Dallas's premier motorsport engineering team and help us build the future of racing.</p>
+                <div class="application-stats">
+                    <div class="stat">
+                        <span class="stat-number">100+</span>
+                        <span class="stat-label">Active Members</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">6</span>
+                        <span class="stat-label">Sub-Teams</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form -->
+    <section class="application-form">
+        <div class="container">
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <div class="progress-steps">
+                    <div class="step active" data-step="1">
+                        <span class="step-number">1</span>
+                        <span class="step-label">Personal Info</span>
+                    </div>
+                    <div class="step" data-step="2">
+                        <span class="step-number">2</span>
+                        <span class="step-label">Team Preferences</span>
+                    </div>
+                    <div class="step" data-step="3">
+                        <span class="step-number">3</span>
+                        <span class="step-label">Experience</span>
+                    </div>
+                    <div class="step" data-step="4">
+                        <span class="step-number">4</span>
+                        <span class="step-label">Review & Submit</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form Container -->
+            <form id="application-form" class="form-container">
+                <!-- Step 1: Personal Information -->
+                <div class="form-step active" id="step-1">
+                    <h2>Personal Information</h2>
+                    <p>Tell us about yourself and your academic background.</p>
+                    
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">UTD Email *</label>
+                            <input type="email" id="email" name="email" placeholder="netid@utdallas.edu" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="major">Major *</label>
+                            <select id="major" name="major" required>
+                                <option value="">Select your major</option>
+                                <option value="mechanical-engineering">Mechanical Engineering</option>
+                                <option value="electrical-engineering">Electrical Engineering</option>
+                                <option value="computer-engineering">Computer Engineering</option>
+                                <option value="computer-science">Computer Science</option>
+                                <option value="biomedical-engineering">Biomedical Engineering</option>
+                                <option value="materials-science">Materials Science</option>
+                                <option value="physics">Physics</option>
+                                <option value="mathematics">Mathematics</option>
+                                <option value="business">Business</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="graduationYear">Expected Graduation Year *</label>
+                            <select id="graduationYear" name="graduationYear" required>
+                                <option value="">Select graduation year</option>
+                                <option value="2025">2025</option>
+                                <option value="2026">2026</option>
+                                <option value="2027">2027</option>
+                                <option value="2028">2028</option>
+                                <option value="2029">2029</option>
+                                <option value="2030">2030</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="gpa">Current GPA</label>
+                            <input type="number" id="gpa" name="gpa" min="0" max="4" step="0.01" placeholder="3.50">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2: Team Preferences -->
+                <div class="form-step" id="step-2">
+                    <h2>Team Preferences</h2>
+                    <p>Select your preferred sub-teams and tell us about your interests.</p>
+                    
+                    <div class="form-group">
+                        <label>Primary Team Interest *</label>
+                        <div class="team-options">
+                            <div class="team-option">
+                                <input type="radio" id="team-aero" name="primaryTeam" value="aerodynamics" required>
+                                <label for="team-aero">
+                                    <i class="fas fa-wind"></i>
+                                    <span class="team-name">Aerodynamics</span>
+                                    <span class="team-desc">Design and optimize vehicle aerodynamics</span>
+                                </label>
+                            </div>
+                            <div class="team-option">
+                                <input type="radio" id="team-chassis" name="primaryTeam" value="chassis" required>
+                                <label for="team-chassis">
+                                    <i class="fas fa-car"></i>
+                                    <span class="team-name">Chassis</span>
+                                    <span class="team-desc">Frame design and structural analysis</span>
+                                </label>
+                            </div>
+                            <div class="team-option">
+                                <input type="radio" id="team-drivetrain" name="primaryTeam" value="drivetrain" required>
+                                <label for="team-drivetrain">
+                                    <i class="fas fa-cogs"></i>
+                                    <span class="team-name">Drivetrain</span>
+                                    <span class="team-desc">Transmission and power delivery systems</span>
+                                </label>
+                            </div>
+                            <div class="team-option">
+                                <input type="radio" id="team-electrical" name="primaryTeam" value="electrical" required>
+                                <label for="team-electrical">
+                                    <i class="fas fa-bolt"></i>
+                                    <span class="team-name">Electrical</span>
+                                    <span class="team-desc">Wiring, sensors, and electrical systems</span>
+                                </label>
+                            </div>
+                            <div class="team-option">
+                                <input type="radio" id="team-suspension" name="primaryTeam" value="suspension" required>
+                                <label for="team-suspension">
+                                    <i class="fas fa-car-side"></i>
+                                    <span class="team-name">Suspension</span>
+                                    <span class="team-desc">Wheel and suspension geometry</span>
+                                </label>
+                            </div>
+                            <div class="team-option">
+                                <input type="radio" id="team-business" name="primaryTeam" value="business" required>
+                                <label for="team-business">
+                                    <i class="fas fa-chart-line"></i>
+                                    <span class="team-name">Business</span>
+                                    <span class="team-desc">Sponsorship, marketing, and team management</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Secondary Team Interests (Select all that apply)</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="secondaryTeams" value="aerodynamics">
+                                <span>Aerodynamics</span>
+                            </label>
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="secondaryTeams" value="chassis">
+                                <span>Chassis</span>
+                            </label>
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="secondaryTeams" value="drivetrain">
+                                <span>Drivetrain</span>
+                            </label>
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="secondaryTeams" value="electrical">
+                                <span>Electrical</span>
+                            </label>
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="secondaryTeams" value="suspension">
+                                <span>Suspension</span>
+                            </label>
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="secondaryTeams" value="business">
+                                <span>Business</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="motivation">Why do you want to join DFR? *</label>
+                        <textarea id="motivation" name="motivation" rows="4" required 
+                            placeholder="Tell us about your interest in motorsport engineering, what you hope to learn, and how you can contribute to the team..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="availability">Weekly Time Commitment *</label>
+                        <select id="availability" name="availability" required>
+                            <option value="">Select your availability</option>
+                            <option value="5-10">5-10 hours per week</option>
+                            <option value="10-15">10-15 hours per week</option>
+                            <option value="15-20">15-20 hours per week</option>
+                            <option value="20+">20+ hours per week</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Step 3: Experience & Skills -->
+                <div class="form-step" id="step-3">
+                    <h2>Experience & Skills</h2>
+                    <p>Share your relevant experience, skills, and projects.</p>
+                    
+                    <div class="form-group">
+                        <label>Technical Skills (Select all that apply)</label>
+                        <div class="skills-grid">
+                            <label class="skill-option">
+                                <input type="checkbox" name="skills" value="cad">
+                                <span>CAD (SolidWorks, Fusion 360, etc.)</span>
+                            </label>
+                            <label class="skill-option">
+                                <input type="checkbox" name="skills" value="programming">
+                                <span>Programming (C++, Python, MATLAB, etc.)</span>
+                            </label>
+                            <label class="skill-option">
+                                <input type="checkbox" name="skills" value="circuit-design">
+                                <span>Circuit Design & PCB Layout</span>
+                            </label>
+                            <label class="skill-option">
+                                <input type="checkbox" name="skills" value="welding">
+                                <span>Welding & Fabrication</span>
+                            </label>
+                            <label class="skill-option">
+                                <input type="checkbox" name="skills" value="machining">
+                                <span>CNC Machining</span>
+                            </label>
+                            <label class="skill-option">
+                                <input type="checkbox" name="skills" value="3d-printing">
+                                <span>3D Printing</span>
+                            </label>
+                            <label class="skill-option">
+                                <input type="checkbox" name="skills" value="data-analysis">
+                                <span>Data Analysis</span>
+                            </label>
+                            <label class="skill-option">
+                                <input type="checkbox" name="skills" value="project-management">
+                                <span>Project Management</span>
+                            </label>
+                            <label class="skill-option">
+                                <input type="checkbox" name="skills" value="none">
+                                <span>No prior experience (willing to learn!)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="projects">Relevant Projects or Experience</label>
+                        <textarea id="projects" name="projects" rows="4" 
+                            placeholder="Describe any relevant projects, internships, research, or hands-on experience you have..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="motorsport-experience">Motorsport Experience</label>
+                        <textarea id="motorsport-experience" name="motorsportExperience" rows="3" 
+                            placeholder="Any experience with racing, automotive work, or motorsport involvement..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="languages">Programming Languages (if applicable)</label>
+                        <input type="text" id="languages" name="languages" 
+                            placeholder="e.g., C++, Python, MATLAB, Arduino, etc.">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="software">Software Proficiency</label>
+                        <input type="text" id="software" name="software" 
+                            placeholder="e.g., SolidWorks, Fusion 360, Eagle, KiCad, etc.">
+                    </div>
+                </div>
+
+                <!-- Step 4: Review & Submit -->
+                <div class="form-step" id="step-4">
+                    <h2>Review & Submit</h2>
+                    <p>Please review your application before submitting.</p>
+                    
+                    <div class="review-summary" id="review-summary">
+                        <!-- Review content will be populated by JavaScript -->
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-option">
+                            <input type="checkbox" id="agreement" name="agreement" required>
+                            <span>I agree to commit the time and effort required to be an active member of DFR *</span>
+                        </label>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-option">
+                            <input type="checkbox" id="privacy" name="privacy" required>
+                            <span>I agree to the collection and use of my information for team communication and management *</span>
+                        </label>
+                    </div>
+
+                    <div class="submit-info">
+                        <p><strong>What happens next?</strong></p>
+                        <ul>
+                            <li>Your application will be reviewed by the team leadership</li>
+                            <li>You'll receive an email within 1-2 weeks with next steps</li>
+                            <li>Selected candidates will be invited for an interview</li>
+                            <li>New members typically join at the start of each semester</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="form-navigation">
+                    <button type="button" class="btn btn-secondary" id="prev-btn" style="display: none;">Previous</button>
+                    <button type="button" class="btn btn-primary" id="next-btn">Next</button>
+                    <button type="submit" class="btn btn-primary" id="submit-btn" style="display: none;">Submit Application</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Dallas Formula Racing</h3>
+                    <p>University of Texas at Dallas</p>
+                    <p>Student-led motorsport engineering team</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>University of Texas at Dallas</p>
+                    <p>Richardson, TX 75080</p>
+                    <p>Email: dfr@utdallas.edu</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="cars.html">Cars</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+                        <li><a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+                        <li><a href="#"><i class="fab fa-youtube"></i> YouTube</a></li>
+                        <li><a href="#"><i class="fab fa-facebook"></i> Facebook</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Dallas Formula Racing. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../scripts/main.js"></script>
+    <script src="../scripts/application.js"></script>
+</body>
+</html>

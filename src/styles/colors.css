@@ -1,0 +1,106 @@
+/* DFR School Color Scheme */
+
+/* CSS Custom Properties (Variables) */
+:root {
+  /* Primary Colors */
+  --jet: #2d2d2aff;
+  --black-olive: #353831ff;
+  --sea-green: #51906aff;
+  --bronze: #d48735ff;
+  --baby-powder: #f1f5f2ff;
+
+  /* HSL Values */
+  --jet-hsl: hsla(60, 3%, 17%, 1);
+  --black-olive-hsl: hsla(86, 7%, 21%, 1);
+  --sea-green-hsl: hsla(144, 28%, 44%, 1);
+  --bronze-hsl: hsla(31, 65%, 52%, 1);
+  --baby-powder-hsl: hsla(135, 17%, 95%, 1);
+
+  /* RGB Values */
+  --jet-rgb: rgba(45, 45, 42, 1);
+  --black-olive-rgb: rgba(53, 56, 49, 1);
+  --sea-green-rgb: rgba(81, 144, 106, 1);
+  --bronze-rgb: rgba(212, 135, 53, 1);
+  --baby-powder-rgb: rgba(241, 245, 242, 1);
+
+  /* Semantic Color Assignments */
+  --primary-dark: var(--jet);
+  --primary-medium: var(--black-olive);
+  --primary-accent: var(--sea-green);
+  --secondary-accent: var(--bronze);
+  --background-light: var(--baby-powder);
+
+  /* Text Colors */
+  --text-primary: var(--jet);
+  --text-secondary: var(--black-olive);
+  --text-accent: var(--sea-green);
+  --text-highlight: var(--bronze);
+  --text-light: var(--baby-powder);
+
+  /* Background Colors */
+  --bg-primary: var(--baby-powder);
+  --bg-secondary: var(--jet);
+  --bg-accent: var(--sea-green);
+  --bg-highlight: var(--bronze);
+
+  /* Border Colors */
+  --border-primary: var(--jet);
+  --border-secondary: var(--black-olive);
+  --border-accent: var(--sea-green);
+}
+
+/* Gradient Definitions */
+.dfr-gradient-top {
+  background: linear-gradient(0deg, #2d2d2aff, #353831ff, #51906aff, #d48735ff, #f1f5f2ff);
+}
+
+.dfr-gradient-right {
+  background: linear-gradient(90deg, #2d2d2aff, #353831ff, #51906aff, #d48735ff, #f1f5f2ff);
+}
+
+.dfr-gradient-bottom {
+  background: linear-gradient(180deg, #2d2d2aff, #353831ff, #51906aff, #d48735ff, #f1f5f2ff);
+}
+
+.dfr-gradient-left {
+  background: linear-gradient(270deg, #2d2d2aff, #353831ff, #51906aff, #d48735ff, #f1f5f2ff);
+}
+
+.dfr-gradient-top-right {
+  background: linear-gradient(45deg, #2d2d2aff, #353831ff, #51906aff, #d48735ff, #f1f5f2ff);
+}
+
+.dfr-gradient-bottom-right {
+  background: linear-gradient(135deg, #2d2d2aff, #353831ff, #51906aff, #d48735ff, #f1f5f2ff);
+}
+
+.dfr-gradient-top-left {
+  background: linear-gradient(225deg, #2d2d2aff, #353831ff, #51906aff, #d48735ff, #f1f5f2ff);
+}
+
+.dfr-gradient-bottom-left {
+  background: linear-gradient(315deg, #2d2d2aff, #353831ff, #51906aff, #d48735ff, #f1f5f2ff);
+}
+
+.dfr-gradient-radial {
+  background: radial-gradient(#2d2d2aff, #353831ff, #51906aff, #d48735ff, #f1f5f2ff);
+}
+
+/* Color Utility Classes */
+.text-jet { color: var(--jet); }
+.text-black-olive { color: var(--black-olive); }
+.text-sea-green { color: var(--sea-green); }
+.text-bronze { color: var(--bronze); }
+.text-baby-powder { color: var(--baby-powder); }
+
+.bg-jet { background-color: var(--jet); }
+.bg-black-olive { background-color: var(--black-olive); }
+.bg-sea-green { background-color: var(--sea-green); }
+.bg-bronze { background-color: var(--bronze); }
+.bg-baby-powder { background-color: var(--baby-powder); }
+
+.border-jet { border-color: var(--jet); }
+.border-black-olive { border-color: var(--black-olive); }
+.border-sea-green { border-color: var(--sea-green); }
+.border-bronze { border-color: var(--bronze); }
+.border-baby-powder { border-color: var(--baby-powder); }
